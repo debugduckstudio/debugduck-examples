@@ -1,0 +1,25 @@
+# Debug Duck C# & .NET Examples (Module 1 Companion Repo)
+
+Runnable C# snippets matching **Module 1** of **C# & .NET Complete Visual Mastery (Zero to Architect)** on **Debug Duck** (`@TheDebugDuckDev`).
+
+Watch the full visual playlist on YouTube:
+https://www.youtube.com/@TheDebugDuckDev
+
+## Episodes Included
+| Episode | Topic | Watch on YouTube | Folder |
+| :--- | :--- | :--- | :--- |
+| **Ep 01** | OOP in C# Explained Simply (Duck's Coffee Shop) | https://youtu.be/K-TreuLjR8o | [`Ep01_OOP/`](./Ep01_OOP/) |
+| **Ep 02** | Stack vs. Heap, Value vs. Reference Types & Boxing | https://youtu.be/nb9kQ5iMYm4 | [`Ep02_StackVsHeap/`](./Ep02_StackVsHeap/) |
+| **Ep 03** | Immutability, Records, Equality & Null Safety | https://youtu.be/vPz-gvFjbX0 | [`Ep03_RecordsAndNullSafety/`](./Ep03_RecordsAndNullSafety/) |
+| **Ep 04** | SOLID Principles in Real C# Systems (900-Line Refactor) | https://youtu.be/qAu8wT2AyDk | [`Ep04_SOLIDPrinciples/`](./Ep04_SOLIDPrinciples/) |
+
+## Free Visual Handbook Sample PDF
+Download the free C# & OOP Visual Sample PDF (10-Module Handbook):
+https://debugduck-academy.vercel.app/products/csharp-interview.html
+
+## Run Locally
+```bash
+dotnet --version   # .NET 8 / 9 / 10
+# Open any folder and run or copy the standalone example into a console app:
+dotnet new console -n Demo && cd Demo
+```
