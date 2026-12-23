@@ -12,6 +12,7 @@ https://www.youtube.com/@TheDebugDuckDev
 | **Ep 02** | Stack vs. Heap, Value vs. Reference Types & Boxing | https://youtu.be/nb9kQ5iMYm4 | [`Ep02_StackVsHeap/`](./Ep02_StackVsHeap/) |
 | **Ep 03** | Immutability, Records, Equality & Null Safety | https://youtu.be/vPz-gvFjbX0 | [`Ep03_RecordsAndNullSafety/`](./Ep03_RecordsAndNullSafety/) |
 | **Ep 04** | SOLID Principles in Real C# Systems (900-Line Refactor) | https://youtu.be/qAu8wT2AyDk | [`Ep04_SOLIDPrinciples/`](./Ep04_SOLIDPrinciples/) |
+| **Ep 05** | Generics in C# Explained Simply (Constraints, Reification & Variance) | https://youtu.be/ddoWkW9gCH0 | [`Ep05_Generics/`](./Ep05_Generics/) |
 
 ## Free Visual Handbook Sample PDF
 Download the free C# & OOP Visual Sample PDF (10-Module Handbook):
