@@ -1,6 +1,6 @@
-# Debug Duck C# & .NET Examples (Module 1 Companion Repo)
+# Debug Duck C# & .NET Examples (Companion Repo)
 
-Runnable C# snippets matching **Module 1** of **C# & .NET Complete Visual Mastery (Zero to Architect)** on **Debug Duck** (`@TheDebugDuckDev`).
+Runnable C# snippets matching **C# & .NET Complete Visual Mastery (Zero to Architect)** on **Debug Duck** (`@TheDebugDuckDev`).
 
 Watch the full visual playlist on YouTube:
 https://www.youtube.com/@TheDebugDuckDev
@@ -13,6 +13,7 @@ https://www.youtube.com/@TheDebugDuckDev
 | **Ep 03** | Immutability, Records, Equality & Null Safety | https://youtu.be/vPz-gvFjbX0 | [`Ep03_RecordsAndNullSafety/`](./Ep03_RecordsAndNullSafety/) |
 | **Ep 04** | SOLID Principles in Real C# Systems (900-Line Refactor) | https://youtu.be/qAu8wT2AyDk | [`Ep04_SOLIDPrinciples/`](./Ep04_SOLIDPrinciples/) |
 | **Ep 05** | Generics in C# Explained Simply (Constraints, Reification & Variance) | https://youtu.be/ddoWkW9gCH0 | [`Ep05_Generics/`](./Ep05_Generics/) |
+| **Ep 06** | C# Collections Under the Hood (List, Dictionary, HashSet, Queue, Stack & Concurrent) | https://youtu.be/nVDrxzuNJs4 | [`Ep06_Collections/`](./Ep06_Collections/) |
 
 ## Free Visual Handbook Sample PDF
 Download the free C# & OOP Visual Sample PDF (10-Module Handbook):
