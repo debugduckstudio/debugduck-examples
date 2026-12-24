@@ -14,6 +14,7 @@ https://www.youtube.com/@TheDebugDuckDev
 | **Ep 04** | SOLID Principles in Real C# Systems (900-Line Refactor) | https://youtu.be/qAu8wT2AyDk | [`Ep04_SOLIDPrinciples/`](./Ep04_SOLIDPrinciples/) |
 | **Ep 05** | Generics in C# Explained Simply (Constraints, Reification & Variance) | https://youtu.be/ddoWkW9gCH0 | [`Ep05_Generics/`](./Ep05_Generics/) |
 | **Ep 06** | C# Collections Under the Hood (List, Dictionary, HashSet, Queue, Stack & Concurrent) | https://youtu.be/nVDrxzuNJs4 | [`Ep06_Collections/`](./Ep06_Collections/) |
+| **Ep 07** | Delegates, Func, Action, Predicates & Closures (Old vs. Modern C# 12) | https://youtu.be/oZT--0DA4-w | [`Ep07_DelegatesAndClosures/`](./Ep07_DelegatesAndClosures/) |
 
 ## Free Visual Handbook Sample PDF
 Download the free C# & OOP Visual Sample PDF (10-Module Handbook):
