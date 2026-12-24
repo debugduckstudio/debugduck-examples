@@ -16,7 +16,7 @@ https://www.youtube.com/@TheDebugDuckDev
 
 ## Free Visual Handbook Sample PDF
 Download the free C# & OOP Visual Sample PDF (10-Module Handbook):
-https://debugduck-academy.vercel.app/products/csharp-interview.html
+https://thedebugduck.com/products/csharp-interview.html
 
 ## Run Locally
 ```bash
